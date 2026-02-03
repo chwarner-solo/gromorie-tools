@@ -1,0 +1,30 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "grimorie-tools"
+version = "0.1.0"
+description = "Grimorie DM tools to manage Stories"
+dependencies = [
+    "fastapi>=0.104.0",
+    "uvicorn[standard]>=0.24.0",
+    "strawberry-graphql[fastapi]>=0.220.0",
+    "pydantic>=2.0.0",
+    "neo4j>=5.13.0",
+]
+optional-dependencies.dev = [
+    "pytest>=7.4.0",
+    "pytest-asyncio>=0.21.0",
+    "httpx>=0.25.0",
+    "python-dotenv>=1.0.0"
+]
+
+[tool.setuptools]
+packages = ["grimoire"]
+
+[tool.ruff]
+line-length = 120
+
+[tool.black]
+line-length = 80
